@@ -74,3 +74,4 @@ Export the template from the Presets panel to a single file, then import that fi
 Movavi Academic is a product of Movavi. Windows is a trademark of Microsoft Corporation. Other product names and file format names mentioned in these release notes are trademarks of their respective owners.
 
 <!-- m:1456eace14 -->
+
